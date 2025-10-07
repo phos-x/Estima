@@ -1,7 +1,5 @@
-Here’s your fully formatted `README.md` for **Restima**, following GitHub’s best practices for clarity, structure, and usability. It includes headings, code blocks, tables, and markdown-friendly formatting to make it easy to read and navigate.
 
 ---
-
 # 🧠 Restima: Predictive Resource Estimation Engine
 
 Restima is a hybrid resource estimation system designed for modern infrastructure and AI workloads. It combines rule-based logic with machine learning to predict CPU, memory, and I/O requirements based on runtime metrics. Built with modularity, observability, and MLOps in mind, Restima adapts to evolving workloads and improves over time.
